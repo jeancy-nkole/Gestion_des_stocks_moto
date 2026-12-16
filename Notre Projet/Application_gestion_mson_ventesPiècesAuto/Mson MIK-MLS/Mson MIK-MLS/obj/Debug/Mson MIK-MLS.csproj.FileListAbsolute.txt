@@ -1,0 +1,65 @@
+C:\Users\NGUNGU\AppData\Local\Temporary Projects\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.exe.config
+C:\Users\NGUNGU\AppData\Local\Temporary Projects\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.exe
+C:\Users\NGUNGU\AppData\Local\Temporary Projects\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.pdb
+C:\Users\NGUNGU\AppData\Local\Temporary Projects\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.csprojResolveAssemblyReference.cache
+C:\Users\NGUNGU\AppData\Local\Temporary Projects\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Form1.resources
+C:\Users\NGUNGU\AppData\Local\Temporary Projects\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Properties.Resources.resources
+C:\Users\NGUNGU\AppData\Local\Temporary Projects\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.csproj.GenerateResource.Cache
+C:\Users\NGUNGU\AppData\Local\Temporary Projects\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.exe
+C:\Users\NGUNGU\AppData\Local\Temporary Projects\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.pdb
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.exe.config
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.exe
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.pdb
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.exe
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.pdb
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.csprojResolveAssemblyReference.cache
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Properties.Resources.resources
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.csproj.GenerateResource.Cache
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Admin.resources
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Ventes.resources
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Produits.resources
+C:\Mes Programmes\kikwit\Mson_des_ventes piecesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Clients.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.exe.config
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.exe
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.pdb
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.exe
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.pdb
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\bin\Debug\fr-CD\Mson MIK-MLS.resources.dll
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Admin.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Index_connexion.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Vendeurs.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Produits.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Properties.Resources.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Ventes.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Index_connexion.fr-CD.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.csproj.GenerateResource.Cache
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\fr-CD\Mson MIK-MLS.resources.dll
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.ajoutClient.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.rapportVentes.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.AjoutAdmins.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Rapport_Client.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Rapport_Produit.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Rapport_Vendeur.resources
+C:\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.csprojResolveAssemblyReference.cache
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.exe.config
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.exe
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.pdb
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.exe
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\bin\Debug\Mson MIK-MLS.pdb
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\bin\Debug\fr-CD\Mson MIK-MLS.resources.dll
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.csprojResolveAssemblyReference.cache
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Admin.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.AjoutAdmins.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.ajoutClient.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Index_connexion.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.rapportVentes.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Rapport_Client.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Rapport_Produit.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Rapport_Vendeur.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Vendeurs.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Produits.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Properties.Resources.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Ventes.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson_MIK_MLS.Index_connexion.fr-CD.resources
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\Mson MIK-MLS.csproj.GenerateResource.Cache
+C:\Nkole C Sharp\Notre Projet\Application_gestion_mson_ventesPiècesAuto\Mson MIK-MLS\Mson MIK-MLS\obj\Debug\fr-CD\Mson MIK-MLS.resources.dll
